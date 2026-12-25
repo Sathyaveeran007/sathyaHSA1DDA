@@ -1,0 +1,5 @@
+int sum=0;
+for(int i=0;i<n;i++) { int seen[1000]={0},d=0;
+    for(int j=i;j<n;j++) { if(!seen[nums[j]]) { seen[nums[j]]=1; d++; } sum+=d*d; }
+}
+printf("%d",sum);
