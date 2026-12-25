@@ -1,0 +1,7 @@
+int robRange(int *a,int l,int r) {
+    int prev=0,curr=0; for(int i=l;i<=r;i++){int t=curr; curr=fmax(curr,prev+a[i]); prev=t;} return curr;
+}
+int rob(int *a,int n) {
+    if(n==1) return a[0];
+    return fmax(robRange(a,0,n-2),robRange(a,1,n-1));
+}
